@@ -1,3 +1,3 @@
-<svg xmlns:x="http://www.w3.org/2000/svg">
-  <x:script>alert(1)</x:script>
+<svg xmlns="http://www.w3.org/2000/svg">
+  <script href="/path/to/attacker-controlled.js"></script>
 </svg>
